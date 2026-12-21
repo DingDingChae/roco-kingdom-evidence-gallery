@@ -41,3 +41,9 @@ Image SHA-256: `ee73bf0e3aa4a94d7402e5fdb99231bbf3fba5108cfa5e215b706a80455f7ef8
 The production pair is tied to source revision `ecfc27f8ca5182465df891a0f516278f9af9fb7f` and deployment `appgdep_6ab5de65b7d48191a9c98e2202637567`. The local-build pair is not linked to a public source revision or verified deployment. Their capture records say no personal data was visible; both are touch emulations, and their keyboard paths were not exercised. No image was retouched or reconstructed. The PNG files contain no text or EXIF metadata chunks.
 
 The production audit found no console errors or exceptions, requests to other origins, failed resources, unnamed interactive controls, or horizontal page overflow at its two viewports. The local-build layout measurements found no horizontal page overflow, unnamed controls, console errors, exceptions, failed resources, or bad status responses. These focused checks are not a complete accessibility certification. See [the capture article](docs/captures/gallery.md).
+
+## Dim Sum condition
+
+The dim sum code (the dim sum surprise, its switch and the dim sum release code
+names) can never be turned off and may not be modified, removed or bypassed
+without written permission. See `LICENSE`.
